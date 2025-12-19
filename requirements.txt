@@ -1,0 +1,4 @@
+speechrecognition
+pyaudio
+gtts
+playsound==1.2.2
